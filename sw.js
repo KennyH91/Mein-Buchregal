@@ -3,7 +3,7 @@ const CACHE_NAME = 'buchregal-cache-v1';
 // Dateien, die für den Offline-Modus gecacht werden
 const ASSETS_TO_CACHE = [
   './',
-  './Mein_Buchregal_v8.html',
+  './index.html',
   './manifest.json',
   './icon.svg'
 ];
