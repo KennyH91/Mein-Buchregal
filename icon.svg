@@ -1,12 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#9333ea"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" transform="translate(106, 106) scale(12.5)">
-    <path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
-  </g>
+  <!-- Hintergrund (einfacher Indigo/Lila-Ton) -->
+  <rect width="512" height="512" fill="#4644e5"/>
+
+  <!-- Holzregal -->
+  <rect x="64" y="346" width="384" height="22" rx="6" fill="#d99a45"/>
+  <rect x="64" y="362" width="384" height="6" rx="3" fill="#b87c2e"/>
+
+  <!-- Offenes Buch (Einband) -->
+  <rect x="86" y="168" width="236" height="170" rx="14" fill="#3a338c"/>
+  <rect x="184" y="334" width="40" height="12" rx="6" fill="#3a338c"/>
+
+  <!-- Offenes Buch (Seitenblock hinten) -->
+  <path d="M98 182 Q151 168 204 190 Q257 168 310 182 L310 326 Q257 312 204 334 Q151 312 98 326 Z" fill="#e5dfd0"/>
+
+  <!-- Offenes Buch (Seiten vorne) -->
+  <path d="M106 168 Q155 154 204 176 L204 322 Q155 300 106 314 Z" fill="#fbf7ec"/>
+  <path d="M302 168 Q253 154 204 176 L204 322 Q253 300 302 314 Z" fill="#f3eee0"/>
+
+  <!-- Gelbes Lesezeichen -->
+  <path d="M224 166 L252 166 L252 276 L238 262 L224 276 Z" fill="#f5a623"/>
+
+  <!-- Grünes Buch rechts -->
+  <rect x="348" y="198" width="36" height="148" rx="6" fill="#179c84"/>
+  <rect x="348" y="218" width="36" height="6" fill="#46c2aa"/>
+  <rect x="348" y="316" width="36" height="6" fill="#46c2aa"/>
+  <rect x="348" y="328" width="36" height="4" fill="#46c2aa"/>
+
+  <!-- Rotes Buch rechts -->
+  <rect x="386" y="220" width="34" height="126" rx="6" fill="#f04e64"/>
+  <rect x="386" y="238" width="34" height="5" fill="#f78394"/>
+  <rect x="386" y="318" width="34" height="5" fill="#f78394"/>
 </svg>
